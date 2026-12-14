@@ -681,7 +681,7 @@
 
 <!-- ===== NOTIFIKASI (ditulis ulang): variabel ===== -->
 <Var name="nt_hide_fp" expression="ifelse(isnull(#nt_hide_fp),0,#nt_hide_fp)" type="number" const="true" />
-<Var name="nt_auto_open" expression="ifelse(isnull(#nt_auto_open),1,#nt_auto_open)" type="number" const="true" />
+<Var name="nt_auto_open" expression="ifelse(isnull(#nt_auto_open),2,#nt_auto_open)" type="number" const="true" />
 <!-- Ukuran kartu mengikuti video: tinggi 168, jarak antar kartu 20 -->
 <Var name="nt_h" expression="168" type="number" const="true" />
 <Var name="nt_gap" expression="20" type="number" const="true" />
